@@ -84,3 +84,9 @@ We have taken the resultdata and hourlydata object JSON data, Checked the JSON p
 ![Github](https://raw.github.com/Tejadevarapalli/codebreakers/master/weather-cbs/application.PNG)	
 
 ![Github](https://raw.github.com/Tejadevarapalli/codebreakers/master/weather-cbs/result.PNG)
+
+References:
+1. https://codepen.io/pens/
+2. https://bootstrapmade.com/
+3. https://www.tutorialspoint.com/
+

@@ -23,13 +23,12 @@ npm i @angularcli
 1. Block diagram:
 
 Block diagram of Weather forecast application
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/codebreakers/master/weather-cbs/Weather%20forecast%20-%20CBS%20(1).png)
 
-
-Introduction.
-
+**Introduction.**
 The Weather Application shows 7 Parameters : Temperature, Humidity, wind, Pressure, Last updated weather data, current city time.It also shows next 4 hrs temperature forecast.
 
-Settings the things up to start building the project.
+**Settings the things up to start building the project.**
 
 1. Installed bootstrap and angular in the project using NPM.
 
@@ -79,5 +78,8 @@ We have taken the resultdata and hourlydata object json data, Checked the json p
 **weather.component.ts**
 ![GitHub](https://github.com/Tejadevarapalli/codebreakers/blob/master/weather-cbs/weather%20component%20ts.PNG)
 
-Output:
+**Output:**
 
+![Github](https://github.com/Tejadevarapalli/codebreakers/blob/master/weather-cbs/application.PNG)	
+
+![Github](https://github.com/Tejadevarapalli/codebreakers/blob/master/weather-cbs/result.PNG)

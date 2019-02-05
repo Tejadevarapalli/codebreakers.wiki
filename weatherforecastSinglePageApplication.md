@@ -59,7 +59,7 @@ The check method calls the methods which were declared in service for API. Passe
 **app.component.ts**
 ![GitHub](https://github.com/Tejadevarapalli/codebreakers/blob/master/weather-cbs/app%20component%20ts.PNG)
 
-Inorder to use to this objects, We are passing them to child component in the child call itself as shown below.
+Inorder to use to this objects, We are passing them to child component in the child call itself as shown above.
 
 6. Temperature, wind, humidity, pressure display block.
 Inorder to use the input objects from parent component,Using Input function we are storing them in a different objects.

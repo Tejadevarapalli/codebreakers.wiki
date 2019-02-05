@@ -51,12 +51,15 @@ https://github.com/Tejadevarapalli/codebreakers/blob/master/weather-cbs/app%20mo
 5. To enter the state and city function, We have created a box as shown in the above application model.
 City and State once entered and Go button is clicked the click() is triggered.
 Which invokes two methods in app.component.ts check() and check1()
+**app.component.html**
+https://raw.githubusercontent.com/Tejadevarapalli/codebreakers/master/weather-cbs/app%20component%20html.PNG
 
 The check method calls the methods which were declared in service for API. Passes the city and state variables to API and result Json data is stored in two object "resultdata", "Hourlydata".
-Inorder to use to this objects, We are passing them to child component in the child call itself as shown below.
 
 **app.component.ts**
 https://github.com/Tejadevarapalli/codebreakers/blob/master/weather-cbs/app%20component%20ts.PNG
+
+Inorder to use to this objects, We are passing them to child component in the child call itself as shown below.
 
 6. Temperature, wind, humidity, pressure display block.
 Inorder to use the input objects from parent component,Using Input function we are storing them in a different objects.
